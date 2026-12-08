@@ -1,0 +1,20 @@
+{
+  "name": "qualifire",
+  "package": "qualifire",
+  "version": "1.0.0",
+  "title": "مكتبة qualifire — مكتبة qualifire للغة APL للغة APL",
+  "description": "مكتبة qualifire للغة APL. كلمات عربية للغة APL تلف حزمة qualifire.",
+  "entry": "qualifire_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qualifire"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qualifire"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qualifire"
+}
