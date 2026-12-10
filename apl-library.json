@@ -3,7 +3,7 @@
  "package": "qualifire",
  "version": "1.0.0",
  "title": "مكتبة qualifire للغة APL",
- "description": "مكتبة qualifire للغة APL. كلمات عربية للغة APL تلف حزمة qualifire.",
+ "description": "تقييم مخرجات النماذج اللغوية بأسماء عربية: الرسائل والأدوات والسياسات.",
  "entry": "qualifire_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
